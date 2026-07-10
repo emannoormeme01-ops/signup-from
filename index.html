@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <style>
+      body{
+            background-color: #f4f4f4;
+            font-family: Verdana, sans-serif;
+        }
+
+        .form-box{
+            width: 400px;
+            margin: 60px auto;
+            padding: 30px;
+            background-color: #0d8fc2;
+            border-radius: 15px;
+        }
+
+        h1{
+            text-align: center;
+            color: #f1c40f;
+        }
+
+        label{
+            color: #ffffff;
+            font-size: 18px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"]{
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 2px solid #c9aa31;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input[type="submit"]{
+            width: 100%;
+            padding: 12px;
+            background-color: #c9aa31;
+            color: #48626d;;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover{
+            background-color: #a05c21;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+
+        <h1>Sign Up Form</h1>
+
+        <form>
+
+            <label>Username</label><br>
+            <input type="text" placeholder="Enter Username">
+
+            <label>Email</label><br>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Password</label><br>
+            <input type="password" placeholder="Enter Password">
+
+            <label>Confirm Password</label><br>
+            <input type="password" placeholder="Confirm Password">
+
+            <input type="submit" value="Sign Up">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
